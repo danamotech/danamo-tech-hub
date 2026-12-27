@@ -19,7 +19,7 @@ x-logging: &logging
 
 services:
   frontend:
-    image: ${FRONTEND_IMAGE:-ghcr.io/manlikeganga19-tech/danamo-frontend}:${IMAGE_TAG:-latest}
+    image: ${FRONTEND_IMAGE:-ghcr.io/danamotech/danamo-frontend}:${IMAGE_TAG:-latest}
     container_name: ${CONTAINER_PREFIX:-danamo}-frontend
     restart: unless-stopped
     depends_on:
@@ -41,7 +41,7 @@ services:
     logging: *logging
 
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/manlikeganga19-tech/danamo-backend}:${IMAGE_TAG:-latest}
+    image: ${BACKEND_IMAGE:-ghcr.io/danamotech/danamo-backend}:${IMAGE_TAG:-latest}
     container_name: ${CONTAINER_PREFIX:-danamo}-backend
     restart: unless-stopped
     env_file: .env

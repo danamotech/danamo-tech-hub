@@ -1,8 +1,8 @@
 name: Build and publish images
 
 # Builds the backend and frontend images and publishes them to GHCR:
-#   ghcr.io/manlikeganga19-tech/danamo-backend
-#   ghcr.io/manlikeganga19-tech/danamo-frontend
+#   ghcr.io/danamotech/danamo-backend
+#   ghcr.io/danamotech/danamo-frontend
 #
 # Tags:
 #   push to main  -> :main, :latest, :sha-<short>
@@ -30,7 +30,7 @@ concurrency:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_PREFIX: ghcr.io/manlikeganga19-tech/danamo
+  IMAGE_PREFIX: ghcr.io/danamotech/danamo
 
 jobs:
   build:

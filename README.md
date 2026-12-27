@@ -58,7 +58,7 @@ Checks: `npm run lint`, `npm run typecheck`, `npm run build`.
 
 ## Deployment
 
-Every push to `main` builds `ghcr.io/manlikeganga19-tech/danamo-{frontend,backend}` tagged
+Every push to `main` builds `ghcr.io/danamotech/danamo-{frontend,backend}` tagged
 `sha-<commit>`. Production pins a tag in `/opt/danamo/.env`; see
 [deploy/README.md](deploy/README.md) for first deploy, updates, rollback and the shared-edge setup.
 
